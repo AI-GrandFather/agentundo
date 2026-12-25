@@ -1,0 +1,15 @@
+{
+  "name": "agentundo",
+  "version": "0.1.0",
+  "description": "Undo what an AI coding agent did to your files, including shell commands like rm, mv and sed. Works with Claude Code and any other agent.",
+  "type": "module",
+  "exports": "./src/store.mjs",
+  "bin": { "agentundo": "bin/agentundo.mjs" },
+  "files": ["bin/", "src/"],
+  "engines": { "node": ">=20" },
+  "scripts": { "test": "node --test" },
+  "keywords": ["claude-code", "ai-agent", "undo", "checkpoint", "snapshot", "rewind", "codex", "cursor", "backup", "cli"],
+  "author": "Mian Muhammad Athar (https://atharbuilds.com)",
+  "license": "MIT",
+  "repository": { "type": "git", "url": "git+https://github.com/AI-GrandFather/agentundo.git" }
+}
